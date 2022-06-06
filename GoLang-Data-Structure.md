@@ -6,3 +6,10 @@ Implement Linked List
 
 https://levelup.gitconnected.com/go-singly-linked-lists-with-insertion-deletion-traversal-e9da5bb0dbe1
 
+Implement Doubly linked List:
+
+
+Implement Stack and Queue:
+
+
+
