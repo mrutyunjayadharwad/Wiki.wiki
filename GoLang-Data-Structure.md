@@ -1,4 +1,5 @@
-Stack:
+Implement Stack:
+
 https://www.mohitkhare.com/blog/stack-in-golang/
 
 Implement Binary Tree 
@@ -12,7 +13,7 @@ https://levelup.gitconnected.com/go-singly-linked-lists-with-insertion-deletion-
 Implement Doubly linked List:
 
 
-Implement Stack and Queue:
+Implement Queue:
 
 
 
