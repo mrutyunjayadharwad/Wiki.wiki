@@ -1,3 +1,6 @@
+Stack:
+https://www.mohitkhare.com/blog/stack-in-golang/
+
 Implement Binary Tree 
 
 https://blog.devgenius.io/the-main-idea-of-implementing-a-binary-tree-with-golang-556fac53ced4
