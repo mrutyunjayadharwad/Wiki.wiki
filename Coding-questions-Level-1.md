@@ -112,7 +112,7 @@ Explanation: The sum of elements
 from 2nd position to 4th position 
 is 12.
 */
-
+```
 func subarraySum(nums []int, k int) int {
     cnt, sum := 0, 0
     Map := make(map[int]int)
@@ -142,7 +142,7 @@ func main() {
 		}
 	}
 }
-
+```
 **Move all negative elements to end:**
 
 package main
