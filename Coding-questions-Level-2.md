@@ -38,7 +38,7 @@ N = 5
 A[] = {1,2,3,5}
 Output: 4
 */
-
+```
 func main() {
 	A := []int{6, 1, 2, 8, 3, 4, 7, 10, 5}
 
@@ -53,7 +53,7 @@ func main() {
 	fmt.Println(n_sum - sum)
 
 }
-
+```
 **Count of pairs with given sum:**
 
 package main
@@ -72,6 +72,7 @@ arr[0] + arr[1] = 1 + 5 = 6
 and arr[1] + arr[3] = 5 + 1 = 6.
 */
 
+```
 func main() {
 	arr := []int{1, 1, 1, 1}
 	ans := []int{}
@@ -88,6 +89,7 @@ func main() {
 	fmt.Println(ans)
 	fmt.Println("Count of pairs: ", len(ans)/2)
 }
+```
 
 **Duplicates in an Array:**
 
@@ -105,7 +107,7 @@ Output: 2 3
 Explanation: 2 and 3 occur more than once
 in the given array.
 */
-
+```
 func main() {
 	arr := []int{2, 3, 1, 2, 3}
 	ans := []int{}
@@ -121,7 +123,7 @@ func main() {
 	fmt.Println("Duplicate elements: ", ans)
 	fmt.Println("Unique elements: ", m)
 }
-
+```
 **Common elements in 3 sorted Array:**
 
 **First Repeating Element**
@@ -143,7 +145,7 @@ Explanation:
 the only number occuring once.
 Hence, the output is 3.
 */
-
+```
 func main() {
 	arr := []int{-1, 2, -1, 3, 2}
 	m := map[int]int{}
@@ -157,7 +159,7 @@ func main() {
 		}
 	}
 }
-
+```
 **Subarrays with equal 1s and 0s:**
 
 package main
@@ -175,7 +177,7 @@ Explanation: The index range for the 8
 sub-arrays are: (0, 1), (2, 3), (0, 3), (3, 4), 
 (4, 5) ,(2, 5), (0, 5), (1, 6)
 */
-
+```
 func main() {
 	A := []int{1, 0, 0, 1, 0, 1, 1}
 	m := map[int]int{}
@@ -201,7 +203,7 @@ func main() {
 
 	fmt.Println(count)
 }
-
+```
 
 
 
