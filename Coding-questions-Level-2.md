@@ -204,6 +204,51 @@ func main() {
 	fmt.Println(count)
 }
 ```
+**Alternate positive and negative numbers:**
+
+package main
+
+import "fmt"
+
+/*
+Given an unsorted array Arr of N positive and negative numbers. Your task is to create an array of alternate positive and negative numbers without changing the relative order of positive and negative numbers.
+Note: Array should start with positive number.
+Example 1:
+Input:
+N = 9
+Arr[] = {9, 4, -2, -1, 5, 0, -5, -3, 2}
+Output:
+9 -2 4 -1 5 -5 0 -3 2
+*/
+
+```
+func main() {
+	Arr := []int{-5, -2, 5, 2, 4, 7, 1, 8, 0, -8}
+	i, temp := -1, 0
+
+	for j := 0; j < len(Arr); j++ {
+
+		if Arr[j] < 0 {
+			i++
+			temp = Arr[i]
+			Arr[i] = Arr[j]
+			Arr[j] = temp
+		}
+	}
+	fmt.Println(Arr)
+	pos, neg := i+1, 0
+
+	for pos < len(Arr) && neg < pos && Arr[neg] < 0 {
+		temp = Arr[neg]
+		Arr[neg] = Arr[pos]
+		Arr[pos] = temp
+		pos++
+		neg += 2
+	}
+	fmt.Println(Arr)
+
+}
+```
 
 
 
