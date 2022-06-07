@@ -1,4 +1,4 @@
-Peak Element:
+**Peak Element:**
 
 package main
 
@@ -30,13 +30,14 @@ func main() {
 	fmt.Println(index)
 }
 
+**Kth smallest element: **
+
 package main
 
 import (
 	"fmt"
 	"sort"
 )
-Kth smallest element: 
 
 /*
 Given an array arr[] and an integer K where K is smaller than size of array, the task is to find the Kth smallest element in the given array. It is given that all array elements are distinct.
@@ -59,7 +60,8 @@ func main() {
 	fmt.Println(n[k-1])
 }
 
-Frequency in an Array:
+**Frequency in an Array:**
+
 package main
 
 import "fmt"
