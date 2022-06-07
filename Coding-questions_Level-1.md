@@ -212,6 +212,33 @@ func main() {
 
 }
 
+**Intersection of two Arrays:**
+
+package main
+
+import "fmt"
+
+func main() {
+	a := []int{1, 6, 3, 4, 5, 1, 2}
+	b := []int{1, 2, 3, 4, 6, 7, 89, 9, 10, 2}
+	m := map[int]int{}
+
+	lena := len(a) - 1
+	lenb := len(b) - 1
+
+	for i := 0; i <= lena; i++ {
+		for j := 0; j <= lenb; j++ {
+			if a[i] == b[j] {
+				m[a[i]] = a[i]
+			}
+		}
+	}
+	fmt.Println("Interesection count: ", len(m))
+	fmt.Println(m)
+
+}
+
+
 
 
 
