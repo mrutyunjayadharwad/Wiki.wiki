@@ -14,7 +14,7 @@ A[] = {1, 2, 3, 4, 5}
 Output:
 5 1 2 3 4
 */
-
+```
 func main() {
 	A := []int{9, 8, 7, 6, 4, 2, 1, 3}
 
@@ -22,6 +22,7 @@ func main() {
 
 	fmt.Println(A)
 }
+```
 
 **Missing integer in an Array:**
 
