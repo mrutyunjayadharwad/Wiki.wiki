@@ -238,6 +238,36 @@ func main() {
 
 }
 
+**Reverse a string:**
+
+package main
+
+import "fmt"
+
+/*
+You are given a string s. You need to reverse the string.
+Example 1:
+Input:
+s = Geeks
+Output: skeeG
+Example 2:
+Input:
+s = for
+Output: rof
+*/
+
+func main() {
+	s := "for"
+	out := []rune(s)
+	rvrs := ""
+
+	for i := len(out)-1; i >= 0; i-- {
+		rvrs = rvrs + string(out[i])
+	}
+	fmt.Println(rvrs)
+}
+
+
 
 
 
