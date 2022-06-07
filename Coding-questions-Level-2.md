@@ -88,3 +88,120 @@ func main() {
 	fmt.Println("Count of pairs: ", len(ans)/2)
 }
 
+**Duplicates in an Array:**
+
+package main
+
+import "fmt"
+
+/*
+Given an array a[] of size N which contains elements from 0 to N-1, you need to find all the elements occurring more than once in the given array.
+Example 1:
+Input:
+N = 5
+a[] = {2,3,1,2,3}
+Output: 2 3
+Explanation: 2 and 3 occur more than once
+in the given array.
+*/
+
+func main() {
+	arr := []int{2, 3, 1, 2, 3}
+	ans := []int{}
+	m := map[int]int{}
+
+	for i := 0; i < len(arr); i++ {
+		if m[arr[i]] == arr[i] {
+			ans = append(ans, arr[i])
+		} else {
+			m[arr[i]] = arr[i]
+		}
+	}
+	fmt.Println("Duplicate elements: ", ans)
+	fmt.Println("Unique elements: ", m)
+}
+
+**Common elements in 3 sorted Array:**
+
+**First Repeating Element**
+
+**Non-Repeating Element:**
+
+package main
+
+import "fmt"
+
+/*
+Find the first non-repeating element in a given array arr of N integers.
+Note: Array consists of only positive and negative integers and not zero.
+Example 1:
+Input : arr[] = {-1, 2, -1, 3, 2}
+Output : 3
+Explanation:
+-1 and 2 are repeating whereas 3 is
+the only number occuring once.
+Hence, the output is 3.
+*/
+
+func main() {
+	arr := []int{-1, 2, -1, 3, 2}
+	m := map[int]int{}
+
+	for i := 0; i < len(arr); i++ {
+		m[arr[i]] = m[arr[i]] + 1
+	}
+	for key, val := range m {
+		if val == 1 {
+			fmt.Println(key)
+		}
+	}
+}
+
+**Subarrays with equal 1s and 0s:**
+
+package main
+
+import "fmt"
+
+/*
+Given an array containing 0s and 1s. Find the number of subarrays having equal number of 0s and 1s.
+Example 1:
+Input:
+n = 7
+A[] = {1,0,0,1,0,1,1}
+Output: 8
+Explanation: The index range for the 8 
+sub-arrays are: (0, 1), (2, 3), (0, 3), (3, 4), 
+(4, 5) ,(2, 5), (0, 5), (1, 6)
+*/
+
+func main() {
+	A := []int{1, 0, 0, 1, 0, 1, 1}
+	m := map[int]int{}
+
+	sum := 0
+	count := 0
+
+	for i := 0; i < len(A); i++ {
+		if A[i] == 0 {
+			A[i] = -1
+		}
+	}
+
+	for i := 0; i < len(A); i++ {
+		sum = sum + A[i]
+		m[sum] = m[sum] + 1
+		if sum == 0 {
+			count = count + m[sum]
+		} else {
+			count = count + m[sum] - 1
+		}
+	}
+
+	fmt.Println(count)
+}
+
+
+
+
+
