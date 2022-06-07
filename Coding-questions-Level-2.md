@@ -250,6 +250,53 @@ func main() {
 }
 ```
 
+**Subarray with 0 sum:**
+
+package main
+
+import (
+	"fmt"
+)
+
+/*
+Given an array of positive and negative numbers. Find if there is a subarray (of size at-least one) with 0 sum.
+Example 1:
+Input:
+5
+4 2 -3 1 6
+Output:
+Yes
+Explanation:
+2, -3, 1 is the subarray
+with sum 0.
+*/
+```
+func main() {
+	Arr := []int{4, 2, -54, 1, 9}
+	m := map[int]int{}
+	sum := 0
+	flag := 0
+
+	for i := 0; i < len(Arr); i++ {
+		sum = sum + Arr[i]
+		if sum == 0 || m[sum] == 0 || Arr[i] == 0 {
+			flag = 1
+			break
+		} else {
+			m[sum] = 1
+			fmt.Println(m)
+		}
+
+	}
+	if flag == 1 {
+		fmt.Println("Yes")
+	} else {
+		fmt.Println("No")
+	}
+
+}
+```
+
 
 
 
