@@ -1,2 +1,65 @@
 Mercary:
 
+/*
+We are building a word processor and we would like to implement a "word-wrap" functionality.
+
+Given a list of words followed by a maximum number of characters in a line, return a collection of strings where each string element represents a line that contains as many words as possible, with the words in each line being concatenated with a single '-' (representing a space, but easier to see for testing). The length of each string must not exceed the maximum character length per line.
+
+Your function should take in the maximum characters per line and return a data structure representing all lines in the indicated max length.
+
+Examples:
+
+words1 = [ "The", "day", "began", "as", "still", "as", "the",
+          "night", "abruptly", "lighted", "with", "brilliant",
+          "flame" ]
+
+wrapLines(words1, 13) "wrap words1 to line length 13" =>
+
+  [ "The-day-began",
+    "as-still-as",
+    "the-night",
+    "abruptly",
+    "lighted-with",
+    "brilliant",
+    "flame" ]
+
+
+```
+package main
+
+import (
+	"container/list"
+	"fmt"
+)
+
+func main() {
+	var words = []string{"The", "day", "began", "as", "still", "as", "the", "night", "abruptly", "lighted", "with", "brilliant", "flame"}
+	wrap_words(words, 10)
+}
+
+func wrap_words(words1 []string, length int) {
+	var x list.List
+
+	var currentWord, word string
+
+	currentWord = words1[0]
+	i := 0
+
+	for i = 1; i < len(words1); i++ {
+		word = words1[i]
+		if len(currentWord)+len(word)+1 <= length {
+			currentWord = currentWord + "-" + word
+		} else {
+			x.PushBack(currentWord)
+			currentWord = word
+		}
+	}
+	if i == len(words1)-1 {
+		x.PushBack(currentWord)
+	}
+
+	for e := x.Front(); e != nil; e = e.Next() {
+		fmt.Println(e.Value.(string))
+	}
+}
+```
