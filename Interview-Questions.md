@@ -1,4 +1,4 @@
-Mercary:
+Mercari:
 
 /*
 We are building a word processor and we would like to implement a "word-wrap" functionality.
