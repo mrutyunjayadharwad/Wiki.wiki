@@ -3,6 +3,8 @@ Cassandra:
 How to Connect Cassandra DB.
 
 https://golangdocs.com/golang-cassandra-example
+https://www.youtube.com/watch?v=2oVa7JLaO5E
+
 ```
 func main() {
     cluster := gocql.NewCluster("192.168.1.1", "192.168.1.2", "192.168.1.3")
