@@ -63,3 +63,21 @@ func wrap_words(words1 []string, length int) {
 	}
 }
 ```
+
+F5 Networks:
+
+1. Implement stack in go lang.
+2. Add lists
+ List1 =[1,9,3,4]
+ List2 =[  2,3,4]
+output should come 2168
+3. Implement go concurrency
+Array = [1,2,3,4,5,6,7,8,9]
+
+write a two functions to print even and odd.
+use go concurrency to print array as it is.
+
+
+
+
+
