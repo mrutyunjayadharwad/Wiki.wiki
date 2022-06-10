@@ -153,5 +153,43 @@ func validate(str string) bool {
 	return true
 }
 ```
+Intersection of Chars in two strings or longest subsequence present in both of them:
+
+```
+package main
+
+import "fmt"
+
+/*
+Given two sequences, find the length of longest subsequence present in both of them. Both the strings are of uppercase.
+		Example:
+		Input:
+		A = 6, B = 6
+		str1 = ABCDGH
+		str2 = AEDFHR
+		Output: 3
+		Explanation: LCS for input Sequences
+		“ABCDGH” and “AEDFHR” is “ADH” of
+		length 3.
+*/
+
+func main() {
+	str1 := "ABCDGH"
+	str2 := "AEDFHR"
+
+	m := map[string]string{}
+
+	for i := 0; i < len(str1); i++ {
+		m[string(str1[i])] = string(str1[i])
+	}
+	fmt.Println(m)
+	for i := 0; i < len(str2); i++ {
+		if m[string(str2[i])] == string(str2[i]) {
+			fmt.Print(m[string(str2[i])], " ")
+		}
+	}
+}
+```
+
 
 
