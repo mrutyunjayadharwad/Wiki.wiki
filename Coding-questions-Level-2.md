@@ -24,6 +24,21 @@ func main() {
 }
 ```
 
+Rotate array by given input D:
+```
+package main
+
+import "fmt"
+
+func main() {
+	Arr := []int{1, 2, 3, 4, 5, 6, 7}
+	d := 4
+	Ans := make([]int, len(Arr)-1)
+	Ans = append(Arr[d:len(Arr)], Arr[0:d]...)
+	fmt.Println(Ans)
+}
+```
+
 **Missing integer in an Array:**
 
 package main
