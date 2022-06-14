@@ -744,7 +744,32 @@ func main() {
 	}
 }
 ```
+Find second largest integer in an Array:
 
+```
+package main
+
+import "fmt"
+
+func main() {
+	Arr := []int{3, 4, 66, 2, 8, 9, 43}
+
+	first := Arr[0]
+	second := 0
+
+	for i := 1; i < len(Arr); i++ {
+		if Arr[i] > first {
+			second = first
+			first = Arr[i]
+		}else if second<Arr[i] {
+			second=Arr[i]
+		}
+	}
+
+	fmt.Println(second)
+
+}
+```
 
 
 
