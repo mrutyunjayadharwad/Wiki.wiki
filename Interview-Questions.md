@@ -90,6 +90,28 @@ use go concurrency to print array as it is.
 3. Right view of Binary tree
 4. Print even odd of array sequentially using go routines.
 
+**Zebra:**
+
+1. Domen set
+2. Context in Kubernates
+3. Second largest in Array.
+4. GCP deployment
+
+**Radyssys:**
+
+First Round:
+1. Write program to implement channels for Producer and consumer.
+2. Check if linked list has cycle in it or not.
+3. Deployment and Domain Set in Golang.
+4. Networks in docker.
+
+
+Second round:
+1. Stock buy n sell
+2. binary search
+3. Producer consumer in go.
+4. maps
+
 
 
 
