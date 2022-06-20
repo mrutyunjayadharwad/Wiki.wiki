@@ -78,6 +78,17 @@ Array = [1,2,3,4,5,6,7,8,9]
 write a two functions to print even and odd.
 use go concurrency to print array as it is.
 
+Allstate:
+
+Reverse  words in string.
+Two lists and find element not intersection.
+
+PayPal:
+Contexts in Golang
+Defer function
+Right view of Binary tree
+Print even odd of array sequentially using go routines.
+
 
 
 
