@@ -89,6 +89,7 @@ use go concurrency to print array as it is.
 2. Defer and recover function
 3. Right view of Binary tree
 4. Print even odd of array sequentially using go routines.
+5. Find kth largest element in an Array.
 
 **Zebra:**
 
