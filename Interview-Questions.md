@@ -80,15 +80,15 @@ use go concurrency to print array as it is.
 
 **Allstate:**
 
-Reverse  words in string.
-Two lists and find element not intersection.
+1. Reverse  words in string.
+1. Two lists and find element not intersection.
 
 **PayPal:**
 
-Contexts in Golang
-Defer function
-Right view of Binary tree
-Print even odd of array sequentially using go routines.
+1. Contexts in Golang
+2. Defer function
+3. Right view of Binary tree
+4. Print even odd of array sequentially using go routines.
 
 
 
