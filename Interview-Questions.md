@@ -86,7 +86,7 @@ use go concurrency to print array as it is.
 **PayPal:**
 
 1. Contexts in Golang
-2. Defer function
+2. Defer and recover function
 3. Right view of Binary tree
 4. Print even odd of array sequentially using go routines.
 
