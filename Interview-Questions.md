@@ -1,4 +1,4 @@
-Mercari:
+**Mercari:**
 
 /*
 We are building a word processor and we would like to implement a "word-wrap" functionality.
@@ -64,7 +64,7 @@ func wrap_words(words1 []string, length int) {
 }
 ```
 
-F5 Networks:
+**F5 Networks:**
 
 1. Implement stack in go lang.
 2. Add lists
@@ -78,12 +78,13 @@ Array = [1,2,3,4,5,6,7,8,9]
 write a two functions to print even and odd.
 use go concurrency to print array as it is.
 
-Allstate:
+**Allstate:**
 
 Reverse  words in string.
 Two lists and find element not intersection.
 
-PayPal:
+**PayPal:**
+
 Contexts in Golang
 Defer function
 Right view of Binary tree
