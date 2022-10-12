@@ -16,6 +16,8 @@ https://go.dev/play/p/4rQlFnDcJ1B - Minimum of jumps
 
 https://go.dev/play/p/xky0PZ6dYpL - Stack.
 
+https://go.dev/play/p/hmQpuBsAFDK -  go routines(3 routines)
+
 https://go.dev/play/p/hmDo6CHDfui - Triplet sum in array.
 
 https://go.dev/play/p/Q5CYAOYyeSG - Smallest Positive missing number
