@@ -17,18 +17,23 @@ Explanation: index 2 is 3.
 It is the peak element as it is
 greater than its neighbour 2.
 */
+``
+package main
+
+import "fmt"
 
 func main() {
-	n := []int{3, 4, 3}
-	index := 0
+	A := []int{1, 2, 3, 7, 5, 10, 3}
+	m := map[int]int{}
 
-	for i := 0; i <= len(n)-1; i++ {
-		if n[i] < n[i+1] {
-			index = i + 1
+	for i := 1; i < len(A)-1; i++ {
+		if A[i] >= A[i-1] && A[i] >= A[i+1] {
+			m[A[i]] = i
 		}
 	}
-	fmt.Println(index)
+	fmt.Println(m)
 }
+``
 
 **Kth smallest element:**
 
