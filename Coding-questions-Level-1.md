@@ -17,7 +17,7 @@ Explanation: index 2 is 3.
 It is the peak element as it is
 greater than its neighbour 2.
 */
-``
+`
 package main
 
 import "fmt"
@@ -33,7 +33,7 @@ func main() {
 	}
 	fmt.Println(m)
 }
-``
+`
 
 **Kth smallest element:**
 
