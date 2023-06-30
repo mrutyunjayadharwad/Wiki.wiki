@@ -15,11 +15,20 @@ Output:
 5 1 2 3 4
 */
 ```
+package main
+
+import "fmt"
+
 func main() {
-	A := []int{9, 8, 7, 6, 4, 2, 1, 3}
+	A := []int{1, 2, 3, 4, 5}
 
+	//Clockwise
+	A = append(A[1:len(A)], A[0])
+	fmt.Println(A)
+
+	//Anti-Clockwise
+	A = []int{1, 2, 3, 4, 5}
 	A = append([]int{A[len(A)-1]}, A[0:len(A)-1]...)
-
 	fmt.Println(A)
 }
 ```
