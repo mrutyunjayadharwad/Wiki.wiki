@@ -33,5 +33,7 @@ https://go.dev/play/p/suUdlD2KxMc - Clockwise and anticlockwise of Array.
 https://go.dev/play/p/kAlM7oPuYnO - Reverse string.
 
 https://go.dev/play/p/gwFg7cFQXGp - Reverse a word.
+or
+https://go.dev/play/p/MY0jtR8K9AH
 
 https://go.dev/play/p/4Fe7mEFwA9Q - Leaders in Array
