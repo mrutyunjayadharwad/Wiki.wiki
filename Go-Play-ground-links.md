@@ -16,6 +16,8 @@ https://go.dev/play/p/4rQlFnDcJ1B - Minimum of jumps
 
 https://go.dev/play/p/xky0PZ6dYpL - Stack.
 
+https://go.dev/play/p/_WkedVo1GDM- Gorutines to print even or odd
+
 https://go.dev/play/p/hmQpuBsAFDK -  go routines(3 routines)
 
 https://go.dev/play/p/hmDo6CHDfui - Triplet sum in array.
