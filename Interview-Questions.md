@@ -77,6 +77,8 @@ Array = [1,2,3,4,5,6,7,8,9]
 
 write a two functions to print even and odd.
 use go concurrency to print array as it is.
+Ans:
+https://go.dev/play/p/_WkedVo1GDM
 
 **Allstate:**
 
