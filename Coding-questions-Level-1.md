@@ -256,6 +256,38 @@ func main() {
 
 }
 
+OR
+```
+package main
+
+import "fmt"
+
+func main() {
+	a := []int{1, 6, 3, 4, 5, 1, 2}
+	b := []int{1, 2, 3, 4, 6, 7, 8, 9, 6, 5}
+
+	ans := Intersection(a, b)
+
+	fmt.Println(ans)
+}
+
+func Intersection(a, b []int) []int {
+	ans := []int{}
+	m := map[int]bool{}
+
+	for _, val := range a {
+		m[val] = true
+	}
+	for _, val := range b {
+		if m[val] {
+			ans = append(ans, val)
+			m[val] = false
+		}
+	}
+	return ans
+}
+```
+
 **Reverse a string:**
 
 package main
