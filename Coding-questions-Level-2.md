@@ -273,6 +273,8 @@ func main() {
 
 }
 ```
+OR
+https://go.dev/play/p/8fJK_rjpJTl
 
 **Subarray with 0 sum:**
 
