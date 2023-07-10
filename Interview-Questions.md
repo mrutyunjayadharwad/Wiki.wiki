@@ -117,6 +117,22 @@ Second round:
 3. Producer consumer in go.
 4. maps
 
+EPAM Systems:
+
+1. Data Types in Go?
+2. Go Data types which are not in other Languages
+ans: Go, Slice, Chan, defer, recover, Select
+3. Explain the for variants. Explain operators and explain Statements. 
+3. Go routines and how you check 3rd element if you are sending 5 values to chan.
+4. Differences between HTTP1.0 and HTTP1.1 and HTTP comes under which protocol?
+5. Other protocols you have used other than HTTP.
+6. What is Docker multiple images. Basic functionalities/Keywords in Docker.
+7. What are the differences in ADD, COPY in docker.
+8. What is aggregate in MongoDB, and lookup in MongoDB.
+9. What are the data types used in Postgres. and What are the indexing  used in Postgres.
+10. What is SDLC, Explain the stages you have worked in SDLC. Agile?
+11. Differences between Monolithic and MicroServices architecture.
+
 
 
 
