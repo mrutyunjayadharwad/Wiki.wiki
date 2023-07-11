@@ -134,6 +134,45 @@ ans: Go, Slice, Chan, defer, recover, Select
 11. Differences between Monolithic and MicroServices architecture.
 
 
+Persistent Systems:
+1. Can we run go routines Parallel. Ans: Yes.
+2. Networks in Docker
+3. Why docker containers are called light-weight containers.
+3. Advantages of Go lang compared to other languages.
+4. Guess the output
+package main
+
+import "fmt"
+
+func main() {​​
+    var quit chan bool
+    go func() {​​
+        for {​​
+            select {​​
+            case <-quit:
+                fmt.Println("quit")
+                return
+            default:
+                fmt.Println("default")
+            }​​
+        }​​
+    }​​()
+    quit <- true
+}
+
+output: Default and timeout.
+
+5. Write a program to print the Capital and Lower case characters to print sequentially
+https://go.dev/play/p/9BauDSW3S2v
+6. How docker file is written and what are the differences between CMD and Entrypoint.
+7. Differences between GRPC and REST
+8. Networks in Docker?
+9. How do you communicate between two micro services.
+10. What is the retention period for keeping messages in kafka. Ans: 168 hours or 7 days.
+11. Differences between HTTP1.0 and HTTP2.0
+12. K8s Architecture
+
+
 
 
 
