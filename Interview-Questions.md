@@ -140,8 +140,8 @@ Persistent Systems:
 3. Why docker containers are called light-weight containers.
 3. Advantages of Go lang compared to other languages.
 4. Guess the output
+```
 package main
-
 import "fmt"
 
 func main() {​​
@@ -159,6 +159,7 @@ func main() {​​
     }​​()
     quit <- true
 }
+```
 
 output: Default and timeout.
 
