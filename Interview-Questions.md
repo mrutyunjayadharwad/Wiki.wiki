@@ -93,8 +93,7 @@ https://go.dev/play/p/EobyGHa_39S
 2. Defer and recover function
 3. Right view of Binary tree
 4. Print even odd of array sequentially using go routines.
-We cant print sequentially but we can print even once and odd once
-https://go.dev/play/p/CP4IIoPVz_l
+https://go.dev/play/p/OIovXkV3Sqr
 5. Find kth largest element in an Array.
 
 **Zebra:**
