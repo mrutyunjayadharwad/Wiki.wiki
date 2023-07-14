@@ -31,6 +31,8 @@ https://go.dev/play/p/oOUlvrldBRH - Binary Tree implemented.
 
 https://go.dev/play/p/uB22rjjtDKa -  Linked List implemented
 
+https://www.geeksforgeeks.org/queue-in-go-language/ - Queue
+
 https://go.dev/play/p/suUdlD2KxMc - Clockwise and anticlockwise of Array.
 
 https://go.dev/play/p/kAlM7oPuYnO - Reverse string.
