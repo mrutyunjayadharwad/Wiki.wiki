@@ -186,6 +186,14 @@ c. if it's divisible by 6 and 4 print fizzbuzz.
 5. How you make sure the code in your system is available to everyone. Ans: Deploy.
 6. Questions on Docker run and Docker build
 
+Second Round:
+1. How you have achieved the Authentication and Authorisation in your project.
+2. Given rotated Array, Find the target. Ans: Use Binary Search
+3. Given n:=2 or any value find the balanced paranthesis.
+ex: n=1 (), n=2 ()()(()) etc 
+4. For Kanban board design and explain API Contracts.
+5. Design Data base tables for Kanban board.
+
 
 F5 Networks:
 Screening round with Manager.
