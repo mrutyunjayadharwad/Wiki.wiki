@@ -174,6 +174,35 @@ https://go.dev/play/p/9BauDSW3S2v
 11. Differences between HTTP1.0 and HTTP2.0
 12. K8s Architecture
 
+VMWare:
+First Round:
+1. Write a program to check if a number is divisible by 4 and 6
+a. If it's divisible by 4 print fizz
+b. If it's divisible by 6 print buzz
+c. if it's divisible by 6 and 4 print fizzbuzz.
+2. How go code compiles.
+3. What happens when you run go run build and go run main.go
+4. Is it mandatory to have file name as main.go
+5. How you make sure the code in your system is available to everyone. Ans: Deploy.
+6. Questions on Docker run and Docker build
+
+
+F5 Networks:
+Screening round with Manager.
+
+1. Go routines and channels. Use Cases.
+2. How do you monitor go routines memory, CPU.
+3. External packages used in go.
+4. Automation tools used in your application
+5. CICD tools?
+6. How you commit multiple commits in single branch: Ans: Squash.
+7. How do you Pull other changes and push to master.
+8. SSL Certificate.
+9. How many layers in OSI Model, and explain.
+10. Context in Go
+11. What you do with Dockers, K8s
+
+
 
 
 
