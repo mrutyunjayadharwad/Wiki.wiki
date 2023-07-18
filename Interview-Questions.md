@@ -210,6 +210,15 @@ Screening round with Manager.
 10. Context in Go
 11. What you do with Dockers, K8s
 
+Mindera: Screening Round with Lead.
+
+1. What is difference between Observability and Monitoring.
+2. Explain load testing in your project.
+3. Explain how you develop and integration testing.
+4. Questions on how u did High level Design and Low level Design.
+
+
+
 
 
 
