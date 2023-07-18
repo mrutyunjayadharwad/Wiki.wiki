@@ -217,6 +217,12 @@ Mindera: Screening Round with Lead.
 3. Explain how you develop and integration testing.
 4. Questions on how u did High level Design and Low level Design.
 
+PureStorage: 
+First Round:
+1. Time Complexity for iterating through Sets for all functions(Insert,Remove,Iterate,lookUp).
+2. Implementing List and deleting one item in large List. Ans: Replace with last item.
+3. Make use of Array and Map. Make sure all functions have O(1).
+
 
 
 
