@@ -223,6 +223,21 @@ First Round:
 2. Implementing List and deleting one item in large List. Ans: Replace with last item.
 3. Make use of Array and Map. Make sure all functions have O(1).
 
+ZopSmart:
+1. Why Go preferred over other languages.
+2. Write a program to calculate the areas of rectangle and circle. PrintArea() function should print the Area depending on the shape we have given.
+3. Guess the output.
+package main
+import "fmt"
+func appen(arr []int, val int) {
+	arr = append(arr, val)
+}
+func main() {
+	var arr []int
+	appen(arr, 0)
+	fmt.Println(arr[0])
+}
+
 
 
 
