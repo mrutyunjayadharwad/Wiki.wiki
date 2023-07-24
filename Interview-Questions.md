@@ -238,6 +238,16 @@ func main() {
 	fmt.Println(arr[0])
 }
 
+Sedin Technologies:
+1. Write a 5 Go routines to do following.
+// g1 print 1 to 5 and call go routine 2
+// g2 print 6 to 10 and call go routine 3
+// g3 print 11 to 15 and call go routine 1
+// g1 print 16 to 20 and call go routine 2
+// g2 print 20 to 25.
+2. Write a program to showcase use of Interfaces.
+3. Go Advantages compared to other languages.
+
 
 
 
