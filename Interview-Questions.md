@@ -170,7 +170,8 @@ fmt.Println(err==nil)// guess the output
 }
 ```
 Implement your own error in the above example.
-ans:``` 
+ans:
+``` 
 func (e MyError) Error() string{
 return e.Msg
 }
