@@ -138,8 +138,12 @@ ans: Go, Slice, Chan, defer, recover, Select
 Second Round:
 1. Guess the outputs.
 
-A. map declarations with var m[string]string, m:=make(map[string]string,0) and m:=map[string]string{}
-
+A. map declarations 
+```
+ var m1[string]string, // Declares m1 as nil map. Need to use Make function to initialize otherwise runtime error as cant assign to nil map.
+ m2:=make(map[string]string,0) //declares m2 as a non-nil map with an initial capacity of 0.
+ m3:=map[string]string{} //declares m3 as a non-nil empty map, initialized and ready to use.
+```
 B. fix the go routine program where he had asked me to put the lock.
 
 C. 
