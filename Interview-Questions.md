@@ -120,6 +120,7 @@ Second round:
 
 EPAM Systems:
 
+First Round:
 1. Data Types in Go?
 2. Go Data types which are not in other Languages
 ans: Go, Slice, Chan, defer, recover, Select
@@ -134,6 +135,75 @@ ans: Go, Slice, Chan, defer, recover, Select
 10. What is SDLC, Explain the stages you have worked in SDLC. Agile?
 11. Differences between Monolithic and MicroServices architecture.
 
+Second Round:
+1. Guess the outputs.
+A. map declarations with var m[string]string, m:=make(map[string]string,0) and m:=map[string]string{}
+B. fix the go routine program where he had asked me to put the lock.
+C. a:=make([]int,2,2)
+   b:=a[:1]
+   fmt.Println(a,b)
+   b=append(a,b) // guess the output
+   a[0]=1
+   b=append(a,b) 
+   fmt.Println(a,b) // guess the output
+D. type MyErr struct{
+   Msg string
+   err Error
+   code int
+}
+
+func main(){
+   var err error
+   var myer *MyErr
+  fmt.Println(err==nil) //guess the output
+  fmt.Println(myer==nil)//guess the output
+  err=myer
+  fmt.Println(err==nil)// guess the output
+}
+Implement your own error in the above example.
+ans: func (e MyError) Error() string{
+return e.Msg
+}
+Type cast the myer to Error variable and also err to MyError variable.
+how you print the error of type MyError
+E. What will be the output of this fmt.Println(len("世界")) and explain why.
+F. close(ch)
+ fmt.Println(<-ch) // Guess the output.
+
+2. What are the data types in Go.
+3. Differences between byte and rune.
+4. How to convert string to rune.
+ans: rns:=[]rune(Str)
+5. How you find the value in map.
+ans:  if v,found:=m["A"];found{
+}
+6. How do you check whether channel is closed.
+close(ch)
+ans: if v,ok:=<-ch;!ok{
+}
+6. cast empty interface to int type
+ans:
+var i interface{}
+var ii int
+ii=i.(int)
+7. What are the differences between mutex and RWmutex.
+8. If application is responds correctly sometimes and after sometimes it just restarts. What might be the problem.
+One of the answer is Memory leak and explain how you handle the memory leak.
+9. Questions on go profiling.
+10. How to get memory dump in Go/Linux.
+11. How do you select the databases.
+Ans: CAP theorem and ACID priniciples.
+12. What are the isolation levels in DB.
+13. Explain the advantage of Serializable Isolation level.
+14. How to lock specific rows in Table.
+Ans: Select ... for Update or Select ... for Share;
+15. What are the tools we can use for performance issues.
+16. How do you see execution plan for SQL.
+Ans: Explain 
+17. What are the communication protocols.
+18. What is web socket.
+19. What is GRPC and explain advantages of it.
+20. What is agile. Its advantages and disadvantages.
 
 Persistent Systems:
 1. Can we run go routines Parallel. Ans: Yes.
