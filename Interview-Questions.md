@@ -173,14 +173,18 @@ err=myer
 fmt.Println(err==nil)// guess the output
 }
 ```
-Implement your own error in the above example.
+In order to use err=myer we should make use of the below function.
 ans:
 ``` 
-func (e MyError) Error() string{
-return e.Msg
+func (e *MyErr) Error() string {
+	return e.Msg
 }
 ```
-Type cast the myer to Error variable and also err to MyError variable.
+To convert MyErr to err variable use below code
+```
+if myerFromErr, ok := err.(*MyErr); ok {
+}
+```
 how you print the error of type MyError
 E. What will be the output of this fmt.Println(len("世界")) and explain why.
 
