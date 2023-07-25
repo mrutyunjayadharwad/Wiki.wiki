@@ -137,7 +137,9 @@ ans: Go, Slice, Chan, defer, recover, Select
 
 Second Round:
 1. Guess the outputs.
+
 A. map declarations with var m[string]string, m:=make(map[string]string,0) and m:=map[string]string{}
+
 B. fix the go routine program where he had asked me to put the lock.
 C. a:=make([]int,2,2)
    b:=a[:1]
