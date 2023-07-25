@@ -139,35 +139,46 @@ Second Round:
 1. Guess the outputs.
 
 A. map declarations with var m[string]string, m:=make(map[string]string,0) and m:=map[string]string{}
+
 B. fix the go routine program where he had asked me to put the lock.
-C. a:=make([]int,2,2)
+
+C. 
+```
+a:=make([]int,2,2)
    b:=a[:1]
    fmt.Println(a,b)
    b=append(a,b) // guess the output
    a[0]=1
    b=append(a,b) 
    fmt.Println(a,b) // guess the output
-D. type MyErr struct{
+```
+D. 
+```
+type MyErr struct{
    Msg string
    err Error
    code int
 }
 
 func main(){
-   var err error
-   var myer *MyErr
-  fmt.Println(err==nil) //guess the output
-  fmt.Println(myer==nil)//guess the output
-  err=myer
-  fmt.Println(err==nil)// guess the output
+var err error
+var myer *MyErr
+fmt.Println(err==nil) //guess the output
+fmt.Println(myer==nil)//guess the output
+err=myer
+fmt.Println(err==nil)// guess the output
 }
+```
 Implement your own error in the above example.
-ans: func (e MyError) Error() string{
+ans:``` 
+func (e MyError) Error() string{
 return e.Msg
 }
+```
 Type cast the myer to Error variable and also err to MyError variable.
 how you print the error of type MyError
 E. What will be the output of this fmt.Println(len("世界")) and explain why.
+
 F. close(ch)
  fmt.Println(<-ch) // Guess the output.
 
