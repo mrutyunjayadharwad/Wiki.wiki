@@ -186,6 +186,7 @@ if myerFromErr, ok := err.(*MyErr); ok {
 }
 ```
 how you print the error of type MyError
+
 E. What will be the output of this fmt.Println(len("世界")) and explain why.
 
 F. close(ch)
