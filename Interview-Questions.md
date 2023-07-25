@@ -180,7 +180,7 @@ func (e *MyErr) Error() string {
 	return e.Msg
 }
 ```
-To convert MyErr to err variable use below code
+To convert Err to MyErr variable use below code
 ```
 if myerFromErr, ok := err.(*MyErr); ok {
 }
