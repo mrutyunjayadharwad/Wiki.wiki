@@ -191,6 +191,7 @@ E. What will be the output of this fmt.Println(len("世界")) and explain why.
 
 F. close(ch)
  fmt.Println(<-ch) // Guess the output.
+Ans: You can recieve the channel still if its closed. If its int channel then it will print default value as 0.
 
 2. What are the data types in Go.
 3. Differences between byte and rune.
