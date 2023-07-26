@@ -359,6 +359,8 @@ Ans: docker ps; docker stop; docker rm;
 Docker logs <container-name> >> mylogs.logs
 7. How you take the first 100 lines of logs and also how you tail the logs continuosly.
 docker logs <container-name> --tail 100 and docker logs <container-name> --tail 0 -f
+8. How do you parse boolean
+ans:strconv.Formatbool(b)
 
 
 
