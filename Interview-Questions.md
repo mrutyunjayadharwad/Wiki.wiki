@@ -341,6 +341,26 @@ Sedin Technologies:
 2. Write a program to showcase use of Interfaces.
 3. Go Advantages compared to other languages.
 
+IBM:
+1. What are the different class loaders in Java.
+2. Swap the variables in an Array.
+3. Write a go routine program to produce and consume using channels.
+4. Sort the map based on values.
+Muttu=100
+Neetha=200
+Arun=50
+Output:
+Arun=50
+Muttu=100
+Neetha=200
+5. How you change the container image to new jar version if its running.
+Ans: docker ps; docker stop; docker rm; 
+6. How you take the logs of docker containers.
+Docker logs <container-name> >> mylogs.logs
+7. How you take the first 100 lines of logs and also how you tail the logs continuosly.
+docker logs <container-name> --tail 100 and docker logs <container-name> --tail 0 -f
+
+
 
 
 
