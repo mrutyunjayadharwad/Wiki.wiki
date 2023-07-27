@@ -44,3 +44,5 @@ or
 https://go.dev/play/p/4AnElsaGqDG
 
 https://go.dev/play/p/4Fe7mEFwA9Q - Leaders in Array
+
+Merge two sorted arrays: https://go.dev/play/p/HaJ27msOAhG
