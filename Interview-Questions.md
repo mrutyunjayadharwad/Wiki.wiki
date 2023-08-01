@@ -267,6 +267,9 @@ https://go.dev/play/p/9BauDSW3S2v
 11. Differences between HTTP1.0 and HTTP2.0
 12. K8s Architecture
 
+3rd Round(Techno/Managerial Round):
+1. 
+
 VMWare:
 First Round:
 1. Write a program to check if a number is divisible by 4 and 6
