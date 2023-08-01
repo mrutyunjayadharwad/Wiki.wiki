@@ -362,6 +362,12 @@ docker logs <container-name> --tail 100 and docker logs <container-name> --tail 
 8. How do you parse boolean
 ans:strconv.Formatbool(b)
 
+Oracle:
+
+1. 3 tables(Customer, transactions and Country). Write a SQL query to calculate total commission based on the commission according to
+countrywise. Write using Join.
+2. Guess the 
+
 
 
 
