@@ -268,7 +268,14 @@ https://go.dev/play/p/9BauDSW3S2v
 12. K8s Architecture
 
 3rd Round(Techno/Managerial Round):
-1. 
+1. Write a program to find longest substring in string.
+Ex: abcabcdd output:3
+pwwkew output:3
+2. Differences between GRPC and REST and advantages.
+3. Explain Authentication and Authorization of your project.
+4. Explain the agile process your follow, Reviewers and how you deploy.
+5. Explain how you design your requirements.
+6. Explain the databases you used in your project.
 
 VMWare:
 First Round:
