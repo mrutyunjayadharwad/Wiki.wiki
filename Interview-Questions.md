@@ -228,6 +228,16 @@ Ans: Explain
 19. What is GRPC and explain advantages of it.
 20. What is agile. Its advantages and disadvantages.
 
+3rd Round(Techno/Managerial Round):
+1. Write a program to find longest substring in string.
+Ex: abcabcdd output:3
+pwwkew output:3
+2. Differences between GRPC and REST and advantages.
+3. Explain Authentication and Authorization of your project.
+4. Explain the agile process your follow, Reviewers and how you deploy.
+5. Explain how you design your requirements.
+6. Explain the databases you used in your project.
+
 Persistent Systems:
 1. Can we run go routines Parallel. Ans: Yes.
 2. Networks in Docker
@@ -266,16 +276,6 @@ https://go.dev/play/p/9BauDSW3S2v
 10. What is the retention period for keeping messages in kafka. Ans: 168 hours or 7 days.
 11. Differences between HTTP1.0 and HTTP2.0
 12. K8s Architecture
-
-3rd Round(Techno/Managerial Round):
-1. Write a program to find longest substring in string.
-Ex: abcabcdd output:3
-pwwkew output:3
-2. Differences between GRPC and REST and advantages.
-3. Explain Authentication and Authorization of your project.
-4. Explain the agile process your follow, Reviewers and how you deploy.
-5. Explain how you design your requirements.
-6. Explain the databases you used in your project.
 
 VMWare:
 First Round:
