@@ -382,6 +382,18 @@ Ex: aabdd output: abd
 https://go.dev/play/p/_x6BsY9pihu
 4. Explain the logic how you implement LRU Cache in Go.
 
+Altimetrik:
+1. Did you use GRPC in your project and write simple Proto files. and Advantages of GRPC.
+2. What is the error code for bad data. Ans:400 bad request.
+3. What is the difference between Git Fetch and Git pull.
+4. Write a Program to reverse a string using runes and without using runes.
+Without using Runes: https://go.dev/play/p/NFZdISW8Ip5
+5. Write a go routines program to Produce and Consume.
+6. How do you lock the variables in go Routines.
+7. Differences between Postgress and SQL.
+8. 
+
+
 
 
 
