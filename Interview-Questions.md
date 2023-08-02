@@ -376,7 +376,10 @@ Oracle:
 
 1. 3 tables(Customer, transactions and Country). Write a SQL query to calculate total commission based on the commission according to
 countrywise. Write using Join.
-2. Guess the 
+2. Guess the output where he had given some typescript code.
+3. Write a program in go to remove duplicate characters in string
+Ex: aabdd output: abd
+4. Explain the logic how you implement LRU Cache in Go.
 
 
 
