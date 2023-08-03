@@ -391,7 +391,38 @@ Without using Runes: https://go.dev/play/p/NFZdISW8Ip5
 5. Write a go routines program to Produce and Consume.
 6. How do you lock the variables in go Routines.
 7. Differences between Postgress and SQL.
-8. 
+8. Explain about agile process in your project.
+
+Hunger Station:
+
+1st Round(Screening round with HR):
+1. What are indexes and differences between clustered indexes and non clustered indexes.
+2. SOLID Principles and Design patterns.
+
+2nd Round(Techincal round with Manager):
+1. Write a sql query to fetch the below output
+Users:
+Id.  name  recommended_by
+1.   ABC.  null
+2.   BCD.   1
+3.   EFG.   2
+4.   HIJ.  null
+
+output:
+Id.  name  recommended_by
+1.   ABC.  null
+2.   BCD.   1
+3.   EFG.   2
+
+2. Write a code to showcase PayOrder() and your code should have split payment methods example cash:50 Credit Card: 50 and Wallet:50
+3. What is Thread and GoRoutine.
+4. What is CircuitBreaker design pattern.
+5. What is Eventual Consistency.
+6. What is context.
+7. What is SOLID Principles and Design patterns and explain few design patterns you have come across.
+8. What parameters you consider to convert monolithic to microservices architecture.
+9. 
+
 
 
 
