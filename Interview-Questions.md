@@ -421,7 +421,7 @@ Id.  name  recommended_by
 6. What is context.
 7. What is SOLID Principles and Design patterns and explain few design patterns you have come across.
 8. What parameters you consider to convert monolithic to microservices architecture.
-9. 
+9. What is cache-aside and cache-through
 
 
 
