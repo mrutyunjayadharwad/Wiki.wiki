@@ -383,6 +383,7 @@ https://go.dev/play/p/_x6BsY9pihu
 4. Explain the logic how you implement LRU Cache in Go.
 
 Altimetrik:
+First Round:
 1. Did you use GRPC in your project and write simple Proto files. and Advantages of GRPC.
 2. What is the error code for bad data. Ans:400 bad request.
 3. What is the difference between Git Fetch and Git pull.
@@ -392,6 +393,16 @@ Without using Runes: https://go.dev/play/p/NFZdISW8Ip5
 6. How do you lock the variables in go Routines.
 7. Differences between Postgress and SQL.
 8. Explain about agile process in your project.
+
+Second Round:
+1. Why do you prefer GoLang compared to other languages.
+2. Explain how do you deploy your application.
+3. If you have 1 billion records in Database how do you fetch them fast in GoLang.
+4. What if you want to put 1 billion records into front end. Ans: Pagination
+5. How do you start reading the kafka topic messages from beginning if you are in the middle.
+Ans: Kafka Consumer API: You can set the auto.offset.reset configuration to "earliest" before restarting your consumer. This will make the consumer start from the earliest offset for each partition.
+6. Whats the command to check the logs of Microservices in K8s.
+
 
 Hunger Station:
 
