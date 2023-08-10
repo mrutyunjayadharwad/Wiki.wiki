@@ -434,6 +434,32 @@ Id.  name  recommended_by
 8. What parameters you consider to convert monolithic to microservices architecture.
 9. What is cache-aside and cache-through
 
+Ericsson:
+
+First Round:
+1. How do you deploy servers
+2. How do you communicate between servers.
+3. What are services in K8s.
+4. If there are billion records then how you sume those records in Go.
+Ans: Use 100 goroutines to fetch the records and find sum.
+Devide the records into chunks and wrote logic for deviding them as chunks.
+5. Write Producer and Consumer go routine program.
+
+Second Round:
+1. Write simple Docker file for Hello World.
+2. Why Docker is used.
+3. If there are two functions are accessing same topic in kafka and wants to read messages simultaneously then how would you do.
+Ans: Consumers should be on same consumer group and also you can subscribe the topic at same time.
+4. What kind of K8s YAML files you have used.
+5. Can we create .exe file of Go in linux and run it on Windows.
+Ans: Yes. By changing the GOOS in env variables.
+6. Write Go routine program to produce values and receive it in Main(). Use channels.
+https://go.dev/play/p/y6tnB0sHRMY
+7. Write a Binary Search in Go.
+https://go.dev/play/p/AyZqkqYvrvs
+
+
+
 
 
 
