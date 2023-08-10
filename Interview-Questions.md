@@ -457,6 +457,7 @@ Ans: Yes. By changing the GOOS in env variables.
 https://go.dev/play/p/y6tnB0sHRMY
 7. Write a Binary Search in Go.
 https://go.dev/play/p/AyZqkqYvrvs
+8. What is Stateful set and Daemonset.
 
 
 
