@@ -479,6 +479,35 @@ First Round:
 3. Do you know Generics.
 4. DBs you have used in your project.
 
+Second Round:
+1. Why might you use a race detector?
+2. Why might you use an ellipsis?
+3. Can we return the multiple value?
+4. If you come across a function that is returning 10 values, how might you improve that?
+5. Why might you use a _ (underscore) for an import?
+6. Why might you use a string pointer vs a string in a json model?
+7. What do you use a defer function again?
+8. Is there anything you have to watch out for in defer?
+9. When might you get a panic? How do you recover from them?
+10. If you get a panic in production, how will you go about fixing or investigating that?
+11. Have there been times where you have found a function hard to unit test, how did you resolve that?
+12. When unit testing code that does an http requst, how do you test that?
+- Is there any unit testing lory that you might use?
+13. Why might you use mutex.loc and mutex.unlock?
+14. When you try to write to a map with multiple thread and you did not have that mutex.loc and
+mutex.unlock what would you do?
+15. Have you used frameworks in go, such as gorm or chi, have you used them before? what do you like or
+dislike about them?
+16. Have you used build pipelines/continuous intergration before such as Jenkins or Github actions?
+(We use a bit of a mix bit bucket &amp; github actions)
+17. What has been the most exciting piece of work that you did and why?
+18. What is your approach when you disagree with a solution by other engineers and what if it&#39;s your tech
+lead that you disagree with?
+19. What is your approach to staying productive and collaborative in the remote work environment?
+20. When and how do you reach out for help?
+21. How do you make sure you don&#39;t get stuck for too long?
+22. When reviewing another developer&#39;s code, what do you look for
+
 
 
 
