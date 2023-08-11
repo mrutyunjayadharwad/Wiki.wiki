@@ -459,6 +459,26 @@ https://go.dev/play/p/y6tnB0sHRMY
 https://go.dev/play/p/AyZqkqYvrvs
 8. What is Stateful set and Daemonset.
 
+Wallmart:
+
+First Round:
+1. What are the differences between GoRoutine and Threads
+2. Advantages of Concurrency over MultiThreading.
+3. Write a Go program to print even or odd using two go routines.
+4. Find the eqiuilibrium in an Array 
+Input: Arr[1, 4, 1, 2, 2] Output: 2 where 1 is the equilibrium, left array:1+4 and right Array: 1+2+2
+Input: Arr[5, 1, 1, 2, 1] Output:1 where 1 is the equilibrium, left Array:5 and Right Array:1+1+2+1
+Ans: https://go.dev/play/p/Ti6w-7h_DOa
+5. What is REST.
+6. Did you use SQL and NoSQL DBs
+
+Encora:
+First Round:
+1. Write a stack program in Go.
+2. Why Go is used other than all languages.
+3. Do you know Generics.
+4. DBs you have used in your project.
+
 
 
 
