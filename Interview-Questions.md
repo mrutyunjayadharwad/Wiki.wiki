@@ -472,6 +472,18 @@ Ans: https://go.dev/play/p/Ti6w-7h_DOa
 5. What is REST.
 6. Did you use SQL and NoSQL DBs
 
+Second Round:
+1. Write a go routine program to sum the rows using Go routines and print the result in same order as input.
+Input:
+Arr := [][]int{
+		{0, 1, 2, 3},
+		{4, 5, 6, 7},
+		{8, 9, 10, 11},
+		{12, 13, 14, 15},
+	}
+Output:{6,22,38,54}
+2. Write a program to implement net/http handler interface.
+
 Encora:
 First Round:
 1. Write a stack program in Go.
