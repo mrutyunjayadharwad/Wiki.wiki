@@ -520,6 +520,28 @@ lead that you disagree with?
 21. How do you make sure you don&#39;t get stuck for too long?
 22. When reviewing another developer&#39;s code, what do you look for
 
+Wissen Technology:
+1. How much space does it take
+type MyStruct struct {
+    myBool  bool
+    myFloat float64
+    myInt   int32
+}
+and
+type MyStruct struct {
+    myFloat float64
+    myBool  bool
+    myInt   int32
+}
+2. Write a code to generate a JWT Token.
+3. Write a code to implement Stack.
+4. How do you swap variables in Go.
+5. What is buffered channel and unbuffered channel in Go.
+6. How do you synchronise between Go routines.
+7. What is function closure in Go.
+8. Write a code to implement panic and recover in Go.
+
+
 
 
 
