@@ -542,6 +542,31 @@ type MyStruct struct {
 7. What is function closure in Go.
 8. Write a code to implement panic and recover in Go.
 
+NetApp:
+Screening Round:
+1. Explain the tech stack you have used in Uber.
+2. How do you deploy, test and tools you have used.
+3. What is your role and responsibilities.
+4. Tell few commands you have used in Kubernates.
+5. How do you see errors of pods, which K8 command do you use?
+6. What is persistent and non-persistent volumes in K8s.
+7. Differences between container and Pod.
+8. Difference between Array and Slice.
+9. Difference between Map and List.
+10. What is Gin
+11. Basic HTTP methods you used in REST.
+12. Give few examples of HTTP error codes.
+13. Guess the outputs.
+
+1. func main() {
+	for index := 0; true; index++ {
+		fmt.Println("Welcome")
+		break
+	}
+}
+
+2. https://go.dev/play/p/6Hir2xjD8jb
+
 
 
 
