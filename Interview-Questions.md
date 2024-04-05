@@ -567,6 +567,64 @@ Screening Round:
 
 2. https://go.dev/play/p/6Hir2xjD8jb
 
+Netapp First Round:
+
+1. Assignment
+Thank you for considering a position with the Astra team at NetApp! We thoroughly enjoyed our recent phone conversation. Before we proceed with the next interview, we would like you to complete a small programming task to better evaluate your suitability for this position.
+
+This task aims to assess your skills and can be completed within a reasonable timeframe. You are encouraged to use ChatGPT for assistance. Please note that the task may not directly reflect the work you would be doing on the team.
+
+Your task is to create an API server that defines a Kubernetes application by namespace and performs backups of the application's resources, such as PVC, Pod, ReplicaSet, Deployment, ConfigMap, and other relevant resources for your test application. The restored application does not need to be fully functional.
+To test your application, please use the ‘mariadb’ application:
+
+helm repo add bitnami https://charts.bitnami.com/bitnami
+
+helm install --create-namespace -n test-mariadb mariadb --set auth.rootPassword=secret,auth.database=db bitnami/mariadb
+
+Your service should support the following three operations:
+
+1. Define the Application: This endpoint should create an internal representation of an existing application (in this case, mariadb) by referencing the namespace that contains the application's resources. The response should return an ‘app_id’ to be used as input for backup creation.
+
+   Example:  curl -X PUT -d '{"namespace":"mariadb", "name":"my mariadb application"}' http://localhost:8080/application/
+
+   Note: For simplicity, an application is defined by a single namespace.
+
+2. Make a Backup of the Application: This endpoint should create a backup of the application, including PVC, Pod, ReplicaSet, Deployment, ConfigMap, and other relevant resources if needed.
+
+   Example: curl -X PUT -d '{"app":"<app id>"}' http://localhost:8080/backup/
+
+3. Restore a Backup: This endpoint should restore a backup into a given namespace.
+
+   Example: curl -X PUT -d '{"namespace":"mariadb", "backupId": "<backup_id>"}' http://localhost:8080/application/
+
+Please create a Dockerfile for this service.
+
+Tips (not required):
+
+- You can use Docker Desktop or Minikube for Kubernetes.
+
+- If it simplifies the solution, feel free to save the backup on the filesystem.
+
+Please provide an archive containing the source code, Dockerfile, and build instructions for the described application. It's important to note that we don't expect a fully implemented solution. As mentioned earlier, you can use ChatGPT to draft and expand the solution based on your background and experience. You can outline missing pieces as mock implementations or add comments where preferred.
+
+We are looking for a solution that demonstrates your ability to develop quality code with associated documentation. Feel free to add comments to the code, highlighting any missing or potential future improvements. We are excited to see what you can accomplish!
+
+You have three (3) calendar days from now to submit your results.  After we receive the archive, we’ll schedule another phone interview with you to discuss your application.
+
+Solution:
+**https://github.com/mrutyunjayadharwad/K8sBackup.git**
+
+Netapp Second Round:
+1. Given a file find out the unique HTTP methods using linux command and also write Go Code.
+Server.log
+1992/10/01 200 GET /Accounts/
+1992/10/01 200 GET /Accounts/gdfhsdbhsd
+1992/10/01 200 GET /Accounts/12345
+1992/10/01 200 DELETE /Accounts/465y565
+1992/10/01 200 DELETE /Accounts/465y565
+1992/10/01 200 DELETE /Accounts/465y565
+1992/10/01 200 DELETE /Accounts/465y565
+
 
 
 
