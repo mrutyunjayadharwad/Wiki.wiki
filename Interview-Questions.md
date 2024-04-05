@@ -616,14 +616,123 @@ Solution:
 
 Netapp Second Round:
 1. Given a file find out the unique HTTP methods using linux command and also write Go Code.
+
 Server.log
 1992/10/01 200 GET /Accounts/
 1992/10/01 200 GET /Accounts/gdfhsdbhsd
 1992/10/01 200 GET /Accounts/12345
 1992/10/01 200 DELETE /Accounts/465y565
-1992/10/01 200 DELETE /Accounts/465y565
-1992/10/01 200 DELETE /Accounts/465y565
-1992/10/01 200 DELETE /Accounts/465y565
+1994/10/01 200 PUT /Accounts/465y565
+1995/10/01 200 POST /Accounts/465y565
+1997/10/01 200 DELETE /Accounts/465y565
+
+Linux Command:
+grep -oE '^[0-9]+/[0-9]+/[0-9]+ [0-9]+ (GET|PUT|DELETE|POST)' Server.log | cut -d' ' -f3 | wc -l  
+
+Go Code:
+https://go.dev/play/p/eznQrh-A_7-
+
+2. Fix the below code
+for(i=1;i<=20;i++){
+    else if(i%3===0){
+        console.log("Fizz");
+    }else if(i%5===0){
+        console.log("Buzz");
+    }else if (i%5===0&&i%3===0){
+    console.log("FizzBuzz");
+    }else{
+        console.log(i);
+    }
+}
+
+Solution:
+Need to check first if (i%5===0&&i%3===0)
+
+3. Fix the code 
+
+import (
+	"fmt"
+	"sync"
+	"time"
+)
+
+func printer(wg *sync.WaitGroup, arg int) {
+	defer wg.Done()
+	time.Sleep(2 * time.Second)
+	fmt.Println(arg)
+}
+
+func main() {
+	wg := &sync.WaitGroup{}
+	var i int
+	for i = 0; i < 10; i++ {
+		go func() { printer(wg, i) }()
+		wg.Add(1)
+	}
+	wg.Wait()
+}
+
+Output is:
+10
+10
+10
+10
+10
+10
+10
+10
+10
+10
+
+Expected should be:
+9
+8
+7
+6
+5
+4
+3
+2
+1
+0
+
+Fix is:
+func printer(wg *sync.WaitGroup, arg int) {
+	defer wg.Done()
+	time.Sleep(2 * time.Second)
+	fmt.Println(arg)
+}
+
+func main() {
+	wg := &sync.WaitGroup{}
+	for i := 0; i < 10; i++ {
+		wg.Add(1)
+		go func(i int) {
+			printer(wg, i)
+		}(i)
+	}
+	wg.Wait()
+}
+
+4. complete the code. Write reverseRunes
+func main() {
+	runes := []rune("abcdefg")
+
+	fmt.Println(string(reverseRunes(runes)))
+}
+
+Solution:
+func reverseRunes(rns []rune) []rune {
+	for i, j := 0, len(rns)-1; i < j; i, j = i+1, j-1 {
+		rns[i], rns[j] = rns[j], rns[i]
+	}
+	return rns
+}
+
+5. Define two different structs A and B, that both have a function "Name() string". Create a function "printName" that can take either of these structs as input and print their name.
+
+Solution: https://go.dev/play/p/aCVc027XAaz
+
 
 
 
