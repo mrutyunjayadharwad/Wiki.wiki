@@ -733,6 +733,13 @@ func reverseRunes(rns []rune) []rune {
 
 Solution: https://go.dev/play/p/aCVc027XAaz
 
+Inflobox:
+1. Write code to check valid parentheses.
+2. Write code to find longest substring in string without duplicate characters.
+3. Guess the output.
+https://go.dev/play/p/IaWJI58pbWe
+
+
 
 
 
